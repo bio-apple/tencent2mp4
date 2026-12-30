@@ -2,7 +2,7 @@
 
 ## 1.腾讯视频下载后的文件路径（Mac电脑）缓存目录:
 ```
-        ~/Library/Containers/com.tencent.tenvideo/Data/Library/Application Support/Download/videoNew
+~/Library/Containers/com.tencent.tenvideo/Data/Library/Application Support/Download/videoNew
 ```
 ## 2.缓存长什么样
 
